@@ -1,0 +1,129 @@
+/*--------------------------------------------------
+    +1: Formatting Reset
+==================================================*/
+html,
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+div,
+p,
+pre,
+address,
+blockquote,
+ul,
+ol,
+dl,
+dt,
+dd,
+form,
+fieldset {
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+strong,
+em {
+    font-weight: bold;
+}
+
+ol,
+ul {
+    list-style-type: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+h2 {
+    font-size: 14px
+}
+
+h3 {
+    font-size: 15px;
+}
+
+address,
+em {
+    font-style: normal;
+}
+
+img {
+    border: none;
+    vertical-align: bottom;
+}
+
+table,
+thead,
+tbody,
+tfoot,
+tr,
+th,
+td,
+caption,
+col,
+colgroup {
+    text-align: inherit;
+    line-height: inherit;
+    font-size: 1em;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+thead {
+    display: table-header-group;
+}
+
+tbody {
+    display: table-row-group;
+}
+
+tfoot {
+    display: table-footer-group;
+}
+
+tr {
+    display: table-row;
+}
+
+th,
+td {
+    display: table-cell;
+}
+
+caption {
+    display: table-caption;
+}
+
+col {
+    display: table-column;
+}
+
+colgroup {
+    display: table-column-group;
+}
+
+button {
+    cursor: pointer;
+}
+
+::-ms-clear,
+::-ms-reveal {
+    display: none;
+    width: 0;
+    height: 0;
+}
